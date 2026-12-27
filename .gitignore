@@ -1,0 +1,44 @@
+# Java / Maven
+backend/target/
+*.jar
+*.war
+*.class
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Python / Lambda build artifacts
+lambda-thumbnail/__pycache__/
+lambda-thumbnail/build/
+lambda-thumbnail/*.zip
+*.pyc
+
+# Terraform state & local files
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
+!terraform/terraform.tfvars.example
+terraform/bootstrap/.terraform/
+terraform/bootstrap/*.tfstate
+terraform/bootstrap/*.tfstate.*
+terraform/bootstrap/*.tfvars
+terraform/tfplan
+terraform/lambda_thumbnail.zip
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

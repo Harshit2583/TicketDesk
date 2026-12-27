@@ -1,0 +1,22 @@
+# =============================================================================
+# Example Terraform Variables File (Copy to terraform.tfvars — DO NOT COMMIT)
+# =============================================================================
+prefix              = "tkt-hr"
+aws_region          = "us-east-1"
+project             = "TicketDesk"
+owner               = "harsh"
+environment         = "dev"
+cost_center         = "CC-1001"
+container_image_tag = "0000000000000000000000000000000000000000" # Replace with exact git commit SHA
+
+# Cost-effective dev defaults (set single_nat_gateway = false & deletion_protection = true for prod)
+single_nat_gateway      = true
+ecs_desired_count       = 1
+backup_retention_period = 7
+log_retention_days      = 14
+deletion_protection     = false
+force_destroy           = true
+
+# Optional: receive SNS alarm emails and provision GitHub Actions OIDC role
+alarm_email = ""
+github_repo = ""
